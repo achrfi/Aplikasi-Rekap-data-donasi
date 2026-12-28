@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 352" width="1040" height="352" role="img" aria-labelledby="title desc">
+  <title id="title">Rekap Data Donasi — Daftar donatur</title>
+  <desc id="desc">Menu 2 menampilkan empat donatur. Anto, Budi, dan Jaki sudah berdonasi. Dimas belum berdonasi.</desc>
+  <rect width="1040" height="352" rx="16" fill="#0d1b29"/>
+  <path d="M16 0H1024Q1040 0 1040 16V50H0V16Q0 0 16 0" fill="#192e40"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="18" fill="#e8f2fa">
+    <path d="m28 18 8 7-8 7m13 0h10" fill="none" stroke="#5ce2c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="69" y="31" font-size="16">go run main.go</text>
+    <text x="1008" y="31" font-size="15" fill="#a9c2d6" text-anchor="end">REKAP DATA DONASI</text>
+    <text x="31" y="91" font-size="21" font-weight="bold" fill="#5ce2c0">02 / DAFTAR DONATUR</text>
+    <text x="1008" y="91" text-anchor="end" fill="#a9c2d6" font-size="16">4 donatur</text>
+    <g fill="#9bb9cc" font-size="15" letter-spacing="1.2">
+      <text x="32" y="132">ID</text>
+      <text x="116" y="132">NAMA</text>
+      <text x="250" y="132">KOTA</text>
+      <text x="558" y="132" text-anchor="end">JUMLAH</text>
+      <text x="614" y="132">STATUS</text>
+      <text x="814" y="132">TUJUAN</text>
+    </g>
+    <path d="M32 146H1008M32 294H1008" stroke="#31495c"/>
+    <g fill="#9bb9cc">
+      <text x="32" y="174">123</text>
+      <text x="32" y="209">456</text>
+      <text x="32" y="244">789</text>
+      <text x="32" y="279">147</text>
+    </g>
+    <text x="116" y="174">Anto<tspan x="250">Palembang</tspan><tspan x="814">Palestina</tspan></text>
+    <text x="116" y="209">Budi<tspan x="250">Medan</tspan><tspan x="814">Yayasan Kanker</tspan></text>
+    <text x="116" y="244">Dimas<tspan x="250">Jakarta</tspan><tspan x="814">Panti Asuhan</tspan></text>
+    <text x="116" y="279">Jaki<tspan x="250">Bandung</tspan><tspan x="814">Palestina</tspan></text>
+    <g text-anchor="end">
+      <text x="558" y="174">Rp5.000</text>
+      <text x="558" y="209">Rp15.000</text>
+      <text x="558" y="244">Rp10.000</text>
+      <text x="558" y="279">Rp20.000</text>
+    </g>
+    <g fill="#5ce2c0">
+      <text x="614" y="174">Sudah Donasi</text>
+      <text x="614" y="209">Sudah Donasi</text>
+      <text x="614" y="244" fill="#ffcb78">Belum Donasi</text>
+      <text x="614" y="279">Sudah Donasi</text>
+    </g>
+    <text x="32" y="329" fill="#a9c2d6" font-size="16">Tekan ENTER untuk melanjutkan.</text>
+    <rect x="330" y="315" width="9" height="17" fill="#5ce2c0"/>
+  </g>
+</svg>
